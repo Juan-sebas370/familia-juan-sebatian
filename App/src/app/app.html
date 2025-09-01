@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Clínica La Familia  Galería</title>
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">
+      <img src="sena.png" alt="Logo Sena" width="80">
+      <h1>FAMILIA</h1>
+    </div>
+    <nav class="principal">
+      <ul class="navbar-nav">
+        <li><a href="#colombia" class="enlace-nav activo">Colombia</a></li>
+        <li><a href="#argentina" class="enlace-nav">Argentina</a></li>
+        <li><a href="#usa" class="enlace-nav">Estados Unidos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <!-- Sección Colombia -->
+    <section id="colombia" class="section">
+      <h2 class="section-title">Colombia</h2>
+      <div class="grid">
+        <figure class="card">
+          <img src="/IMG_20241216_192949.jpg" alt="Colombia 1">
+          <figcaption>Filandia</figcaption>
+          <p></p>
+        </figure>
+        <figure class="card">
+          <img src="/IMG_20250116_151752.jpg" alt="Colombia 2">
+          <figcaption>Finca Filandia</figcaption>
+          <p></p>
+        </figure>
+        <figure class="card">
+          <img src="/IMG_20250206_113138.jpg" alt="Colombia 3">
+          <figcaption>Bus Jerico</figcaption>
+          <p></p>
+        </figure>
+        <figure class="card">
+          <img src="/IMG_20250207_142844.jpg" alt="Colombia 4">
+          <figcaption>Jerico</figcaption>
+          <p></p>
+        </figure>
+        <figure class="card">
+          <img src="/IMG_20250716_121533.jpg" alt="Colombia 5">
+          <figcaption>Cartagena</figcaption>
+          <p></p>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Sección Argentina -->
+    <section id="argentina" class="section">
+      <h2 class="section-title">Argentina</h2>
+      <div class="grid">
+        <figure class="card">
+          <img src="/20181226_160157.jpg" alt="Argentina 1">
+          <figcaption>Obelisco Buenos Aires</figcaption>
+          <p></p>
+        </figure>
+        <figure class="card">
+          <img src="/20181227_154431.jpg" alt="Argentina 2">
+          <figcaption>Buenos Aires</figcaption>
+          <p></p>
+        </figure>
+        <figure class="card">
+          <img src="/20181228_132521.jpg" alt="Argentina 3">
+          <figcaption>River Buneos Aires</figcaption>
+          <p></p>
+        </figure>
+        <figure class="card">
+          <img src="/20181230_153006.jpg" alt="Argentina 4">
+          <figcaption>BOCA Buenos Aires</figcaption>
+          <p></p>
+        </figure>
+        <figure class="card">
+          <img src="/20190102_160855.jpg" alt="Argentina 5">
+          <figcaption>Cataratas del Iguazú</figcaption>
+          <p></p>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Sección Estados Unidos -->
+    <section id="usa" class="section">
+      <h2 class="section-title">Estados Unidos</h2>
+      <div class="grid">
+        <figure class="card">
+          <img src="/IMG_20220827_202001.jpg" alt="USA 1">
+          <figcaption>New Jersey</figcaption>
+          <p></p>
+        </figure>
+        <figure class="card">
+          <img src="/IMG_20220829_195426.jpg" alt="USA 2">
+          <figcaption>New York</figcaption>
+          <p></p>
+        </figure>
+        <figure class="card">
+          <img src="/IMG_20220904_221524.jpg" alt="USA 3">
+          <figcaption>Orlando</figcaption>
+          <p></p>
+        </figure>
+        <figure class="card">
+          <img src="/IMG_20220910_133431.jpg" alt="USA 4">
+          <figcaption>New York</figcaption>
+          <p></p>
+        </figure>
+        <figure class="card">
+          <img src="/IMG_20220910_144908.jpg" alt="USA 5">
+          <figcaption>New York</figcaption>
+          <p></p>
+        </figure>
+      </div>
+    </section>
+
+    <section class="perfil">
+  <div class="perfil-card">
+    <img src="Juan.png" alt="Foto de perfil" class="perfil-foto">
+        <h3>NOMBRE: {{ nombre() }}</h3>
+        <h3>PROGRAMA: {{ programa() }}</h3>
+        <h3>FICHA: {{ ficha() }}</h3>
+        <h3>TELÉFONO: {{ telefono() }}</h3>
+        <p>Tecnólogo en Análisis y Desarrollo de Software</p>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Familia</p>
+  </footer>
+
+</body>
+</html>
+
+
+<router-outlet />
